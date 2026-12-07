@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-concrete: #EAE7E1;
+    --bg-card: #F7F5F0;
+    --ink-carbon: #141413;
+    --ink-slate: #68645E;
+    --accent-orange: #FF4D00;
+    --accent-lime: #C8F135;
+  }
+
+  html {
+    font-family: 'Newsreader', Georgia, serif;
+    background-color: #EAE7E1;
+    color: #141413;
+    color-scheme: light;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #EAE7E1;
+    color: #141413;
+    line-height: 1.5;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #FF4D00;
+    outline-offset: 2px;
+  }
+}
+
+.font-syne {
+  font-family: 'Syne', sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.font-editorial {
+  font-family: 'Newsreader', Georgia, serif;
+}
+
+.font-tech {
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile Warm Concrete Card with physical press physics */
+.concrete-card {
+  background-color: #F7F5F0;
+  border: 1.5px solid #141413;
+  box-shadow: 3px 3px 0px #141413;
+  transition: transform 120ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 120ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 120ms ease;
+}
+
+.concrete-card-interactive:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #141413;
+}
+
+.concrete-card-interactive:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0px 0px 0px #141413;
+}
+
+.concrete-card-active {
+  background-color: #F7F5F0;
+  border: 1.5px solid #141413;
+  box-shadow: 4px 4px 0px #FF4D00;
+}
+
+/* Physical Hardware Button */
+.hardware-btn {
+  background-color: #F7F5F0;
+  color: #141413;
+  border: 1.5px solid #141413;
+  box-shadow: 2px 2px 0px #141413;
+  transition: transform 100ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 100ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    background-color 120ms ease;
+}
+
+.hardware-btn:hover:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px #141413;
+}
+
+.hardware-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px #141413;
+}
+
+.hardware-btn-orange {
+  background-color: #FF4D00;
+  color: #141413;
+  border: 1.5px solid #141413;
+  box-shadow: 2px 2px 0px #141413;
+  transition: transform 100ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 100ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    background-color 120ms ease;
+}
+
+.hardware-btn-orange:hover:not(:disabled) {
+  background-color: #FF621F;
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px #141413;
+}
+
+.hardware-btn-orange:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px #141413;
+}
+
+/* Crisp Swiss Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EAE7E1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 20, 19, 0.25);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #141413;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Opportunity & Application Desk",
+  "description": "Track deadlines, organize application documents, and log status updates across job, internship, working student, student dormitory, and volunteer opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
